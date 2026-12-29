@@ -1,5 +1,5 @@
 /**
- * Douran Imóveis - Simulador Financeiro Imobiliário Avançado
+ * Nerova Imóveis - Simulador Financeiro Imobiliário Avançado
  * Suporta Tabela SAC (parcelas decrescentes) e Tabela PRICE (parcelas fixas)
  */
 
@@ -133,7 +133,7 @@
           this.elements.noteBox.innerHTML = '<strong>Consultoria Private:</strong> Para imóveis de alto padrão, desenhamos estruturação de pagamento personalizada com carência, permuta qualificada ou crédito com garantia.';
         }
         if (this.elements.btnWhatsApp) {
-          const msg = `Olá! Tenho interesse em uma assessoria para imóvel de alto padrão de ${formatBRL(propertyValue)}. Gostaria de falar com um Private Banker da Douran.`;
+          const msg = `Olá! Tenho interesse em uma assessoria para imóvel de alto padrão de ${formatBRL(propertyValue)}. Gostaria de falar com um Private Banker da Nerova.`;
           this.elements.btnWhatsApp.href = getWhatsAppUrl(msg);
           this.elements.btnWhatsApp.innerHTML = '<i data-lucide="shield-check"></i> Falar com Private Banker';
           if (window.lucide) window.lucide.createIcons();
@@ -188,7 +188,7 @@
 
       // Link do WhatsApp com a proposta exata
       if (this.elements.btnWhatsApp) {
-        const msg = `Olá! Fiz uma simulação no site da Douran:
+        const msg = `Olá! Fiz uma simulação no site da Nerova:
 - Imóvel: ${formatBRL(propertyValue)}
 - Entrada (${Math.round(downPercent * 100)}%): ${formatBRL(downPaymentValue)}
 - Prazo: ${years} anos (${this.system})

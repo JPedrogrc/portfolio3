@@ -1,5 +1,5 @@
 /**
- * Douran Imóveis - Script Principal
+ * Nerova Imóveis - Script Principal
  * Controla Modais, Drawer de Favoritos, Formulários, GSAP e Efeitos Visuais
  */
 

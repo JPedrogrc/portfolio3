@@ -1,5 +1,5 @@
 /**
- * Douran Imóveis - Motor de Busca, Filtros Avançados e Favoritos
+ * Nerova Imóveis - Motor de Busca, Filtros Avançados e Favoritos
  */
 
 (function () {
@@ -44,7 +44,7 @@
 
     loadFavorites() {
       try {
-        const saved = localStorage.getItem('douran_favorites');
+        const saved = localStorage.getItem('nerova_favorites');
         if (saved) {
           this.favorites = new Set(JSON.parse(saved));
         }
@@ -55,7 +55,7 @@
 
     saveFavorites() {
       try {
-        localStorage.setItem('douran_favorites', JSON.stringify(Array.from(this.favorites)));
+        localStorage.setItem('nerova_favorites', JSON.stringify(Array.from(this.favorites)));
       } catch (e) {
         console.warn('Erro ao salvar favoritos:', e);
       }
@@ -598,7 +598,7 @@
       if (waBtn) {
         waBtn.style.display = 'inline-flex';
         const titles = favProps.map(p => `• ${p.title} (${p.neighborhood}) - ${formatBRL(p.price)}`).join('\n');
-        const msg = `Olá! Salvei ${favProps.length} imóveis nos meus favoritos no site da Douran:\n\n${titles}\n\nGostaria de mais informações e verificar a disponibilidade deles.`;
+        const msg = `Olá! Salvei ${favProps.length} imóveis nos meus favoritos no site da Nerova:\n\n${titles}\n\nGostaria de mais informações e verificar a disponibilidade deles.`;
         waBtn.href = getWhatsAppUrl(msg);
       }
 

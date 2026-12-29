@@ -1,5 +1,5 @@
 /**
- * Douran Imóveis - Base de Dados de Imóveis Curados
+ * Nerova Imóveis - Base de Dados de Imóveis Curados
  * Propriedades com alta resolução, metadados completos e dados para simulação
  */
 
@@ -526,7 +526,7 @@ const TESTIMONIALS = [
     role: 'Compradora do 1º Imóvel • Parque 10',
     avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80',
     rating: 5,
-    quote: 'Comprar meu primeiro imóvel parecia assustador até eu falar com a equipe da Douran. Eles simularam todas as taxas, aprovaram meu crédito na Caixa em menos de 48 horas e o tour virtual me poupou visitas desnecessárias!',
+    quote: 'Comprar meu primeiro imóvel parecia assustador até eu falar com a equipe da Nerova. Eles simularam todas as taxas, aprovaram meu crédito na Caixa em menos de 48 horas e o tour virtual me poupou visitas desnecessárias!',
     badge: 'Compra Concluída'
   },
   {
@@ -534,7 +534,7 @@ const TESTIMONIALS = [
     role: 'Investidor & Médico • Adrianópolis',
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80',
     rating: 5,
-    quote: 'Atendimento impecável e estritamente sigiloso. Fechamos uma cobertura no Adrianópolis sem qualquer atrito contratual ou burocrático. A assessoria jurídica e tributária da Douran é de longe a melhor da região Norte.',
+    quote: 'Atendimento impecável e estritamente sigiloso. Fechamos uma cobertura no Adrianópolis sem qualquer atrito contratual ou burocrático. A assessoria jurídica e tributária da Nerova é de longe a melhor da região Norte.',
     badge: 'Private Broker'
   },
   {
