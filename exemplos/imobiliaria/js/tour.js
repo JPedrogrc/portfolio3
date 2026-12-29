@@ -1,5 +1,5 @@
 /**
- * Douran Imóveis - Experiência Imersiva de Tour Virtual 360°
+ * Nerova Imóveis - Experiência Imersiva de Tour Virtual 360°
  * Panoramas em alta definição, navegação multi-cômodos e hotspots interativos
  */
 
