@@ -342,3 +342,5 @@ a:hover>.mock,.demo-card:hover .mock{transform:translateY(-4px)}
   .svc.svc-2,.steps{grid-template-columns:1fr}
   .hero-mock{max-width:460px}
 }
+.mock.store .mock-body{background:linear-gradient(160deg,#b23a1e,#8e2c15)}
+.mock.store .mock-btn{background:#1f9d55;color:#fff}
