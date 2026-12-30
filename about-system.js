@@ -1,4 +1,4 @@
-/* Seção Sobre: pontos soltos (o problema) se organizam num sistema
+/* Seção Sobre: pontos soltos se organizam num sistema
    ligado, com dados passando entre interface, API, regras e banco de dados.
    O ciclo se repete; o cursor espalha os pontos por perto. */
 (() => {
@@ -129,14 +129,6 @@
         ctx.fillText(words.slice(2).join(' '), c.x, c.y + R * 0.22);
       } else ctx.fillText(n.label, c.x, c.y);
     });
-    ctx.globalAlpha = 1;
-
-    // legenda: problema ou sistema
-    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
-    ctx.font = `600 ${W < 360 ? 12 : 14}px Inter, sans-serif`;
-    ctx.fillStyle = C.soft;
-    ctx.globalAlpha = 1 - k; ctx.fillText('problema real', 20, H - 22);
-    ctx.globalAlpha = k; ctx.fillText('sistema que funciona', 20, H - 22);
     ctx.globalAlpha = 1;
 
     if (!still) requestAnimationFrame(draw);
