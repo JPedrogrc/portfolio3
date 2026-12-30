@@ -114,6 +114,14 @@ footer a{text-decoration:underline}
   .hero .wrap,.info,.steps{grid-template-columns:1fr}
   .hero .wrap{padding:44px 0 52px}
 }
+@media (max-width:600px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pic{aspect-ratio:2.2;font-size:28px}
+  .card .body{padding:10px 12px 12px}
+  .card h3{font-size:15px}
+  .price{font-size:18px}
+  .price.ask{font-size:15px}
+}
 @media (max-width:480px){.cart-btn span{display:none}.search{flex-direction:column}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
