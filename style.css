@@ -349,3 +349,7 @@ a:hover>.mock,.demo-card:hover .mock{transform:translateY(-4px)}
 .mock.store .mock-body{background:linear-gradient(160deg,#b23a1e,#8e2c15)}
 .mock.store .mock-btn{background:#1f9d55;color:#fff}
 .row img[src$="insideos.png"]{object-fit:contain;background:#fff;padding:8px}
+
+/* animação da seção Sobre: problema vira sistema */
+.about-photo.sys-canvas{display:block;width:100%;height:auto;aspect-ratio:.9;filter:none;background:#17121f;touch-action:pan-y}
+.about-photo.sys-canvas:hover{filter:none}
