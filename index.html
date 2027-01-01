@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>João Pedro Garcia | Desenvolvedor Full Stack</title>
-<meta name="description" content="João Pedro Garcia, desenvolvedor Full Stack em Manaus. Constrói sistemas web da interface ao banco de dados. Aberto a oportunidades, incluindo vagas júnior.">
+<meta name="description" content="João Pedro Garcia, desenvolvedor full stack em Manaus. Já vendeu carro e imóvel, hoje faz software. Procura a primeira vaga como desenvolvedor.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="João Pedro Garcia | Desenvolvedor Full Stack">
-<meta property="og:description" content="Sistemas web da interface ao banco de dados. Veja o GastroTag e outros projetos.">
-<meta property="og:image" content="https://jpedrogrc.github.io/portfolio3/images/gastrotagimgilustrativa.png">
+<meta property="og:description" content="Já vendi carro e imóvel. Hoje faço software. Veja o GastroTag e outros projetos.">
+<meta property="og:image" content="https://jpedrogrc.github.io/portfolio3/images/preview.jpg">
 <meta name="theme-color" content="#f7f6f9">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%235a2d8c'/%3E%3Ctext x='50' y='70' font-size='62' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,7 +29,7 @@
       <li><a href="#stack">Stack</a></li>
       <li><a href="negocios.html">Para negócios</a></li>
       <li><a href="#contact">Contato</a></li>
-      <li><a class="cv" href="Docs/curriculum.pdf" download>Baixar CV</a></li>
+      <li><a class="cv" href="Docs/curriculum.pdf" download="JoaoPedroGarcia_Curriculo.pdf">Baixar CV</a></li>
     </ul>
   </nav>
 </header>
@@ -39,14 +39,14 @@
 <section class="hero wrap" id="home">
   <div class="hero-copy">
     <p class="avail"><i></i>Disponível para trabalho</p>
-    <h1>Desenvolvedor Full Stack pronto para solucionar problemas.</h1>
-    <p class="sub">Graduando em Análise e Desenvolvimento de Sistemas, me chamo João Pedro, meu foco é em desenvolvimento de software, criação e integração de APIs, e resolução de problemas.</p>
+    <h1>Oi, eu sou o João Pedro.</h1>
+    <p class="sub">Já vendi carro e imóvel. Hoje faço software. Sou desenvolvedor full stack em Manaus, estou terminando a faculdade de Análise e Desenvolvimento de Sistemas e procuro minha primeira vaga na área.</p>
     <div class="actions">
-      <a class="btn pri" href="Docs/curriculum.pdf" download><i class="fa-solid fa-download"></i> Baixar currículo</a>
+      <a class="btn pri" href="Docs/curriculum.pdf" download="JoaoPedroGarcia_Curriculo.pdf"><i class="fa-solid fa-download"></i> Baixar currículo</a>
       <a class="btn" href="#project">Ver projetos</a>
     </div>
     <p class="biz-cta">Tem um negócio e precisa de um site? <a href="negocios.html">Veja como eu ajudo</a></p>
-    <p class="now">Agora estou construindo o <a href="#gastrotag">GastroTag</a>, um sistema de controle de validade para cozinhas profissionais.</p>
+    <p class="now">Agora estou construindo o <a href="#gastrotag">GastroTag</a>, que diz para a cozinha até quando um alimento aberto pode ser usado.</p>
   </div>
   <figure class="hero-photo"><canvas class="code-face" role="img" aria-label="Rosto olhando para cima, desenhado com caracteres de código"></canvas><img class="code-src" src="images/img2.jpeg" alt="" width="768" height="1024"></figure>
 </section>
@@ -55,16 +55,17 @@
   <h2 class="reveal">Projetos</h2>
 
   <article class="case reveal" id="gastrotag">
-    <img src="images/gastrotagimgilustrativa.png" alt="Tela do GastroTag" width="1280" height="720" loading="lazy">
+    <img src="images/gastrotag-etiqueta.webp" alt="Totem do GastroTag: filé de tilápia com a data de descarte calculada para refrigerado e para congelado" width="1008" height="756" loading="lazy">
     <div class="case-body">
       <p class="status">Em desenvolvimento</p>
       <h3>GastroTag</h3>
-      <p class="lead">Sistema web para controlar a validade dos alimentos e gerar etiquetas de identificação em cozinhas profissionais.</p>
-      <!-- ATUALIZAR: confirme o texto abaixo, adicione seu papel no projeto e, se tiver, link de demo ou vídeo curto do sistema -->
+      <p class="lead">Abriu o pote? O GastroTag calcula até quando dá para usar e gera a etiqueta.</p>
       <dl>
-        <div><dt>Problema</dt><dd>Em cozinhas profissionais, conferir validade e etiquetar cada insumo é um processo manual e sujeito a erros, com risco de desperdício e de uso de itens vencidos.</dd></div>
-        <div><dt>Solução</dt><dd>Uma aplicação web que registra os alimentos, acompanha a validade e gera as etiquetas.</dd></div>
-        <div><dt>Tecnologias</dt><dd class="chips"><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Prisma</span><span>Docker</span></dd></div>
+        <div><dt>Problema</dt><dd>Todo alimento aberto numa cozinha profissional ganha uma nova data de descarte. Muitas vezes essa conta é feita de cabeça e escrita à mão, no meio do serviço.</dd></div>
+        <div><dt>Como resolve</dt><dd>Um totem no tablet: a pessoa escolhe o produto, confirma a temperatura e imprime. O caso mais simples sai em 4 toques.</dd></div>
+        <div><dt>Decisão</dt><dd>Quem calcula a data é o servidor, não o tablet, e ela nunca passa da validade do fabricante. Se uma regra muda, as etiquetas antigas guardam a regra da época.</dd></div>
+        <div><dt>Meu papel</dt><dd>Começou como projeto em grupo no Senac. Fui responsável pelo desenvolvimento e hoje mantenho o projeto, com mais de 650 testes automatizados.</dd></div>
+        <div><dt>Tecnologias</dt><dd class="chips"><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>Prisma</span><span>Docker</span><span>Vitest</span></dd></div>
       </dl>
       <a class="link" href="https://github.com/Gastro-Tag/Gastro-Tag" target="_blank" rel="noopener noreferrer">Ver código no GitHub</a>
     </div>
@@ -74,31 +75,37 @@
   <div class="rows">
     <article class="row reveal">
       <img src="images/kaelo.png" alt="Kaelo" width="160" height="110" loading="lazy">
-      <div><h3>Kaelo</h3><p>App Android de hábitos que, em vez de zerar a sequência quando você falha, propõe uma retomada: uma versão menor do hábito para voltar no mesmo dia. Funciona 100% offline.</p></div>
+      <div><h3>Kaelo</h3><p>Parou um hábito por alguns dias? Em vez de cobrar, o Kaelo sugere uma versão menor dele para você voltar hoje. App Android, funciona sem internet. Começou em grupo na faculdade e hoje eu mantenho.</p></div>
       <p class="tech">Kotlin, Jetpack Compose, Room</p>
       <p class="lk"><a href="https://github.com/JPedrogrc/Kaelo" target="_blank" rel="noopener noreferrer">GitHub e download</a></p>
     </article>
     <article class="row reveal">
       <img src="images/lirio.png" alt="Lirio Planner" width="160" height="110" loading="lazy">
-      <div><h3>Lirio Planner</h3><p>Planejador de aulas gratuito para Windows: turmas, agenda, preparação das aulas e tarefas, offline e em português, inglês e vietnamita.</p></div>
+      <div><h3>Lirio Planner</h3><p>Turmas, agenda, preparação das aulas e tarefas num lugar só, para professores. Gratuito para Windows, funciona sem internet e fala português, inglês e vietnamita.</p></div>
       <p class="tech">Tauri, Rust, React, TypeScript, SQLite</p>
       <p class="lk"><a href="https://jpedrogrc.github.io/teacher-planner-releases/" target="_blank" rel="noopener noreferrer">Site e download</a></p>
     </article>
     <article class="row reveal">
+      <img src="images/oblivion.webp" alt="Oblivion Awards: tela da cerimônia anunciando a categoria Jogo do Ano" width="160" height="110" loading="lazy">
+      <div><h3>Oblivion Awards</h3><p>A premiação anual de uma comunidade do Discord. Cada um vota em segredo pelo celular, o sistema apura e os vencedores são revelados numa cerimônia ao vivo.</p></div>
+      <p class="tech">React, Node.js, Socket.IO, PostgreSQL</p>
+      <p class="lk"><span class="private">Código privado</span></p>
+    </article>
+    <article class="row reveal">
       <img src="images/placar-api.svg" alt="API de Placar Eletrônico" width="160" height="110" loading="lazy">
-      <div><h3>API de Placar Eletrônico</h3><p>Back-end de placar para futebol, vôlei e basquete, com eventos de jogo em tempo real, cálculo automático do placar, login com JWT e documentação no Swagger.</p></div>
+      <div><h3>API de Placar Eletrônico</h3><p>Gol vale um, cesta vale até três e no vôlei o placar zera a cada set. Esta API registra os lances e faz a conta certa para cada esporte.</p></div>
       <p class="tech">Node.js, Express, MongoDB, JWT</p>
       <p class="lk"><a href="https://github.com/JPedrogrc/placar-api" target="_blank" rel="noopener noreferrer">GitHub</a></p>
     </article>
     <article class="row reveal">
       <img src="images/email-ia.svg" alt="Organizador de e-mails com IA" width="160" height="110" loading="lazy">
-      <div><h3>Organizador de e-mails com IA</h3><p>Automação que lê os e-mails não lidos pela API do Gmail, classifica por categoria e importância e gera um resumo curto de cada um com IA.</p></div>
+      <div><h3>Organizador de e-mails com IA</h3><p>Lê o que está parado na caixa de entrada do Gmail, separa por categoria e importância e resume cada mensagem em poucas linhas.</p></div>
       <p class="tech">Python, Gmail API, Llama 3 (Groq)</p>
       <p class="lk"><a href="https://github.com/JPedrogrc/email-ai-organizer" target="_blank" rel="noopener noreferrer">GitHub</a></p>
     </article>
     <article class="row reveal">
       <img src="images/qualidade.svg" alt="Auditoria e testes de um dashboard" width="160" height="110" loading="lazy">
-      <div><h3>Auditoria e testes de um dashboard</h3><p>Auditoria de qualidade de um dashboard em React: refatoração, proteção contra XSS e excesso de requisições, e 161 testes automatizados, com 98,8% das linhas cobertas.</p></div>
+      <div><h3>Auditoria e testes de um dashboard</h3><p>Trabalho em dupla sobre um dashboard que já existia: refatoramos, protegemos contra XSS e excesso de requisições e escrevemos 161 testes, que cobrem 98,8% das linhas.</p></div>
       <p class="tech">React, Vite, Vitest</p>
       <p class="lk"><a href="https://github.com/JPedrogrc/global-cyber-economic-monitor-main" target="_blank" rel="noopener noreferrer">GitHub</a></p>
     </article>
@@ -106,43 +113,43 @@
 </section>
 
 <section class="wrap" id="about">
-  <h2 class="reveal">Gosto de transformar problemas reais em sistemas que funcionam.</h2>
+  <h2 class="reveal">Antes de programar, eu atendia gente.</h2>
   <div class="about-grid reveal">
     <canvas class="about-photo sys-canvas" role="img" aria-label="Pontos soltos que se organizam num sistema com interface, API, regras e banco de dados"></canvas>
     <div>
       <div class="about-copy">
-        <p>Sou desenvolvedor Full Stack Jr. e graduando em Análise e Desenvolvimento de Sistemas no SENAC AM.</p>
-        <p>Penso o sistema inteiro: a interface, a lógica, as APIs, o banco de dados e a forma como tudo isso se conecta.</p>
-        <p>Meu principal projeto hoje é o GastroTag. Estou em busca de mais oportunidade como desenvolvedor, com foco em vagas de desenvolvimento, mas aberto a outras posições, para aprender em time e entregar valor desde cedo.</p>
+        <p>Vendi carro, vendi imóvel e cuidei de rotina de escritório. Também operei o sistema de cadastro de atletas em competições de futebol.</p>
+        <p>Passei esse tempo do lado de quem usa o sistema. Agora estou do lado de quem faz.</p>
+        <p>Estou terminando Análise e Desenvolvimento de Sistemas no Senac AM e procuro minha primeira vaga como desenvolvedor, num time em que eu possa aprender e ajudar desde o começo.</p>
       </div>
       <dl class="facts">
         <div><dt>Mora em</dt><dd>Manaus, AM</dd></div>
-        <div><dt>Formação</dt><dd>ADS, SENAC AM (2025 a 2026)</dd></div>
-        <div><dt>Foco</dt><dd>Desenvolvimento web Full Stack</dd></div>
-        <div><dt>Procura</dt><dd>Oportunidades em desenvolvimento e afins.</dd></div>
+        <div><dt>Formação</dt><dd>ADS, Senac AM (2025 a 2026)</dd></div>
+        <div><dt>Trabalho</dt><dd>Remoto, híbrido ou presencial</dd></div>
+        <div><dt>Procura</dt><dd>Vaga de desenvolvedor ou de áreas próximas</dd></div>
       </dl>
     </div>
   </div>
 </section>
 
 <section class="wrap" id="stack">
-  <h2 class="reveal">Ferramentas que uso para construir, da interface ao banco de dados.</h2>
+  <h2 class="reveal">O que eu uso para construir.</h2>
   <div class="layers reveal">
     <div class="layer open">
       <button type="button" aria-expanded="true"><h3>Frontend</h3><span class="pm" aria-hidden="true">+</span></button>
-      <div class="pane"><div><p class="t">HTML, CSS, JavaScript, React</p><p>Interfaces responsivas, componentes e boa experiência de uso.</p></div></div>
+      <div class="pane"><div><p class="t">React, TypeScript, JavaScript, Tailwind CSS, Vite</p><p>React e TypeScript estão no GastroTag e no Lirio Planner.</p></div></div>
     </div>
     <div class="layer">
       <button type="button" aria-expanded="false"><h3>Backend</h3><span class="pm" aria-hidden="true">+</span></button>
-      <div class="pane"><div><p class="t">Node.js, Express, Python</p><p>APIs, regras de negócio, autenticação e processamento.</p></div></div>
+      <div class="pane"><div><p class="t">Node.js, Express, Zod, JWT, Python</p><p>Node.js nas APIs do GastroTag e do placar; Python no organizador de e-mails.</p></div></div>
     </div>
     <div class="layer">
       <button type="button" aria-expanded="false"><h3>Dados</h3><span class="pm" aria-hidden="true">+</span></button>
-      <div class="pane"><div><p class="t">PostgreSQL, SQL, Prisma</p><p>Modelagem, consultas e organização dos dados.</p></div></div>
+      <div class="pane"><div><p class="t">PostgreSQL, Prisma, MongoDB, SQLite</p><p>PostgreSQL com Prisma no GastroTag, MongoDB na API de placar.</p></div></div>
     </div>
     <div class="layer">
-      <button type="button" aria-expanded="false"><h3>Ferramentas</h3><span class="pm" aria-hidden="true">+</span></button>
-      <div class="pane"><div><p class="t">Git, GitHub, Docker, Vite</p><p>Versionamento e ambiente de desenvolvimento.</p></div></div>
+      <button type="button" aria-expanded="false"><h3>Testes e infra</h3><span class="pm" aria-hidden="true">+</span></button>
+      <div class="pane"><div><p class="t">Vitest, Docker, GitHub Actions, Git</p><p>No GastroTag, os testes rodam sozinhos a cada alteração.</p></div></div>
     </div>
   </div>
 </section>
@@ -160,7 +167,6 @@
         <li>Botão de WhatsApp e formulário de contato</li>
         <li>Publicação no ar</li>
       </ul>
-      <!-- ATUALIZAR: confirme o preço -->
       <p class="price"><small>A partir de</small> R$ 500</p>
       <div class="svc-actions">
         <a class="btn pri" href="https://wa.me/5592992963524?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20de%20site%20ou%20landing%20page." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Pedir orçamento</a>
@@ -202,8 +208,8 @@
 <section class="wrap" id="contact">
   <div class="contact reveal">
     <div>
-      <h2>Tem uma vaga ou um projeto em mente?</h2>
-      <p class="c-sub">Respondo rápido. Escreva pelo formulário, e-mail ou WhatsApp.</p>
+      <h2>Tem uma vaga ou um projeto? Me conta.</h2>
+      <p class="c-sub">Escreva pelo formulário, por e-mail ou pelo WhatsApp, como for melhor para você.</p>
       <ul class="c-links">
         <li>
           <a href="mailto:jopedrogd1@gmail.com"><i class="fa-solid fa-envelope"></i> jopedrogd1@gmail.com</a>
